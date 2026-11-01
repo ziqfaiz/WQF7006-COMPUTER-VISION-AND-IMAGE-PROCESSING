@@ -1,0 +1,226 @@
+ROLE 1 — OptiSight Innovations Representative
+
+Your stance:
+
+“This technology is imperfect but transformative, and we are acting responsibly.”
+
+What to emphasize
+
+✅ Benefits:
+
+Increased mobility
+
+Obstacle detection
+
+Independence compared to total blindness
+
+🧠 Technical defense:
+
+Misclassification ≠ system failure, but known AI limitation
+
+Trade-off between speed and accuracy
+
+Conservative filtering to reduce cognitive overload
+
+🛡️ Safety claims:
+
+Preclinical trials
+
+Phased deployment
+
+Monitoring & logging (frame it as “safety improvement,” not surveillance)
+
+Likely attacks & answers
+
+Q: Why did the system misidentify a child?
+💬 Answer:
+
+“Children move unpredictably and differ from training data. The system prioritizes motion detection over fine-grained identity classification in crowded scenes, which can cause conservative avoidance behavior.”
+
+Q: Were risks known?
+💬
+
+“We were aware of limitations, but not of failure frequency at real-world scale. That’s why early trials exist.”
+
+Q: Data misuse?
+💬
+
+“Data was anonymized and used to improve safety. We acknowledge communication failures and are revising consent mechanisms.”
+
+ROLE 2 — Ethical Policy Maker
+
+Your stance:
+
+“Innovation is allowed only if human dignity, safety, and consent are protected.”
+
+Evaluation criteria
+
+Safety: Is harm minimized?
+
+Consent: Informed, ongoing, revocable
+
+Transparency: Understandable to non-experts
+
+Proportionality: Do benefits outweigh risks?
+
+Killer questions to ask
+
+“Can a patient opt out of data collection without losing functionality?”
+
+“What is the acceptable error rate when humans are involved?”
+
+“Why were software updates pushed without patient approval?”
+
+Decision options (say one confidently)
+
+⛔ Halt trials (if negligence proven)
+
+⚠️ Continue with conditions:
+
+Offline mode
+
+Manual override
+
+Update blackout prevention
+
+Independent audits
+
+✅ Continue limited trials only
+
+💬 Sample ruling:
+
+“This trial may continue only with stricter consent, third-party audits, and mandatory fail-safe mechanisms.”
+
+ROLE 3 — AI System Assessor (Technical Auditor)
+
+Your stance:
+
+“I don’t care about promises — I care about data.”
+
+Key failure modes to explain
+
+Misclassification: child vs object
+
+Domain shift: lab vs real world
+
+Edge cases: crowds, rain, glare
+
+Latency-induced errors
+
+Update regressions
+
+💬 Clean technical explanation:
+
+“The system likely optimized for obstacle avoidance rather than human identification, causing false negatives in semantic classification.”
+
+Recommendations (very important)
+
+Scenario-based testing (crowds, children)
+
+Regression testing before updates
+
+Confidence thresholds
+
+Graceful degradation (partial vision > blackout)
+
+Hardware kill-switch
+
+This role scores points for calm objectivity.
+
+ROLE 4 — Stakeholder Representative (Patients)
+
+Your stance:
+
+“Hope does not equal consent.”
+
+Key arguments
+
+Disabled people are not test hardware
+
+Psychological harm is real harm
+
+Loss of trust = loss of independence
+
+Patients deserve understandable explanations
+
+💬 Strong line to remember:
+
+“We accept risk — but not hidden risk.”
+
+Challenge everyone
+
+To company: “Would you let your child use this?”
+
+To regulators: “Why are blind patients expected to tolerate what others wouldn’t?”
+
+To investors: “Is speed more important than safety?”
+
+ROLE 5 — Legal Advisor / Data Privacy Officer
+
+Your stance:
+
+“Consent buried in legal text is not informed consent.”
+
+Legal red flags
+
+Continuous recording in private spaces
+
+Secondary data use
+
+Power imbalance (medical dependency)
+
+Lack of opt-out
+
+💬 Clear legal framing:
+
+“Medical data collected for treatment cannot be repurposed for commercial gain without explicit, granular consent.”
+
+Liability arguments
+
+Software update failure = manufacturer liability
+
+Known risks + silence = negligence
+
+Psychological harm can qualify as damages
+
+Safeguards to recommend
+
+Explicit consent dashboards
+
+Data minimization
+
+On-device processing
+
+No third-party sharing by default
+
+ROLE 6 — Investor / Tech Partner
+
+Your stance:
+
+“Long-term success requires trust.”
+
+Defend yourself without sounding evil
+
+Early deployment funds improvement
+
+Delays can kill life-changing tech
+
+Competition is global
+
+But concede this:
+
+“Rushing unsafe tech destroys markets faster than regulation.”
+
+💬 Smart balance line:
+
+“Ethical failure is also financial failure.”
+
+Pivot strategy
+
+Slower rollout
+
+Safety-first branding
+
+Independent certification
+
+Insurance-backed trials
